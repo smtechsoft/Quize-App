@@ -1,0 +1,40 @@
+.quizCard {
+  max-width: 400px;
+  height: fit-content;
+  background-color: #111826;
+  border: 1px solid #111826;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  padding-bottom: 1rem;
+}
+
+.quizCard:hover {
+  box-shadow: 0 0 15px 0 #111826;
+}
+
+.quizCard p {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0.5rem 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+.quizCard img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.quizCard .qmeta {
+  display: flex;
+  justify-content: space-between;
+  padding-right: 6px;
+}
+
+.quizCard .qmeta p {
+  font-size: 15px;
+  font-weight: 400;
+}
